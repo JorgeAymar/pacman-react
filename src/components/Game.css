@@ -1,0 +1,66 @@
+.board {
+  display: grid;
+  grid-template-columns: repeat(28, 20px);
+  grid-template-rows: repeat(31, 20px);
+  border: 2px solid blue;
+  width: 560px;
+  margin: 20px auto;
+  background-color: black;
+  position: relative;
+}
+
+.wall {
+  background-color: blue;
+}
+
+.pacman {
+  background-color: yellow;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+}
+
+.ghost {
+  width: 20px;
+  height: 20px;
+}
+
+.ghost.scared {
+  background-color: darkblue;
+}
+
+.blinky {
+  background-color: red;
+}
+
+.pinky {
+  background-color: pink;
+}
+
+.inky {
+  background-color: cyan;
+}
+
+.clyde {
+  background-color: orange;
+}
+
+.pellet {
+  background-color: white;
+  border-radius: 50%;
+  width: 4px;
+  height: 4px;
+  margin: 8px;
+}
+
+.power-pellet {
+  background-color: white;
+  border-radius: 50%;
+  width: 10px;
+  height: 10px;
+  margin: 5px;
+}
+
+.empty {
+  background-color: black;
+}
